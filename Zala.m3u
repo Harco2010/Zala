@@ -1,9 +1,4 @@
 #EXTM3U url-tvg="https://doas.top/EPG_LITE" m3uautoload=1 cache=2000 deinterlace=1
-#EXTINF:-1 group-title="ИНФО" tvg-logo="https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/f9/61/a1/f961a1fe-408a-4877-fbdb-37d91aebbebd/source/1200x630bb.jpg",Telegram @kseregas
-https://dl.dropboxusercontent.com/s/vjecv5tt07u9vlh/ZALA.mp4
-
-#EXTINF:-1 group-title="ИНФО" tvg-logo="https://cabinet-bank.ru/wp-content/uploads/2021/01/lichnyj-kabinet-edem-tv-registratsiya-avtorizatsiya-i-ispolzovanie-servisa.jpg",EDEM IPTV Service По воросам подключения пишем в Telegram  @kseregas
-https://dl.dropboxusercontent.com/s/gu9faczya9fg5xv/%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0%20EDEM%20TV%20IPTV%20.mp4?dl=1
 
 #EXTINF:-1 tvg-logo="https://fe.svc.ott.zala.by/images//c60x60/broadcastChannel1537186417219.jpg" catchup="append" catchup-days="2" catchup-source="?offset=-${offset}" group-title="Беларусь" logo="http://ex.iptvin.ru/pic/2/TV-220x132-tr.png" channelId="-1" tvg-id="belviasat-plustv",+ТВ Белвиасат
 #EXTVLCOPT:http-user-agent=Mozilla/5.1
